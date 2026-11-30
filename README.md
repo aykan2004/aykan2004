@@ -3,7 +3,7 @@
   <img src="assets/studio.gif" width="100%" alt="Aykan Orscelik, mathematics in Toronto. The laptop replays QuantBet’s 162 settled paper picks in the order they were logged. The model expected 80.6 wins and recorded 44.">
 </picture>
 
-I study mathematics at the University of Toronto Scarborough. I build soccer forecasting models and the data systems I use to test them. I’m looking for a **summer 2027 internship** in quantitative research, machine learning, or data engineering.
+I study mathematics and statistics at the University of Toronto Scarborough. I build soccer forecasting models and the data systems I use to test them. I’m looking for a **summer 2027 internship** in quantitative research, machine learning, or data engineering.
 
 <p>
   <a href="#quantbet"><img src="assets/open-quantbet.png" width="246" alt="QuantBet · Forecasting"></a>
