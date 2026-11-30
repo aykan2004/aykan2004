@@ -37,4 +37,4 @@ I built an Azure service that discovers fixtures across five competitions and re
 
 ## Robotics
 
-I founded the FIRST Robotics Mentors Club at UTSC and The Last Gambit, FRC Team 10634. In its rookie season, the team won the Rookie All Star Award at the Humber Polytechnic district event. [2025 competition results](https://www.thebluealliance.com/team/10634/2025)
+I founded the FIRST Robotics Mentors Club at UofT St. George (https://sop.utoronto.ca/group/first-robotics-mentors-club/) and The Last Gambit, FRC Team 10634. In its rookie season, the team won the Rookie All Star Award at the Humber Polytechnic district event. [2025 competition results](https://www.thebluealliance.com/team/10634/2025)
